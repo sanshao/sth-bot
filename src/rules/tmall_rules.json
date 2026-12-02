@@ -195,6 +195,14 @@
         ]
     },
     {
+        "category": "天猫-百补智能调价软件费",
+        "condition": {
+            "field": "备注",
+            "op": "contains",
+            "value": "百补智能调价软件技术服"
+        }
+    },
+    {
         "category": "天猫-消费券",
         "conditions": [
             {
